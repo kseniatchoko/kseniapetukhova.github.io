@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ksenia Petukhova — SMM, Social Media Design &amp; Email Marketing</title>
-<meta name="description" content="Tallinn-based SMM, social media designer and email marketer. Content agency, brand-side and creator experience. Instagram 20k → 120k, sales 5×, 20 launches.">
+<meta name="description" content="Tallinn-based SMM, social media designer and email marketer with content agency, brand-side and creator experience. I help lifestyle, home and e-commerce brands grow.">
 <meta property="og:title" content="Ksenia Petukhova — Social that sells">
 <meta property="og:description" content="SMM, social media design and email marketing for lifestyle, home and e-commerce brands.">
 <meta property="og:type" content="website">
@@ -47,8 +47,14 @@ a{color:inherit}
 .landing h1{margin:0;font-size:clamp(68px,13.5vw,210px)}
 .landing h1 .o{color:var(--orange)}
 .disciplines{display:flex;flex-wrap:wrap;gap:12px;margin:40px 0 0;padding:0;list-style:none}
-.disciplines li{padding:10px 20px;border:2px solid var(--ink);border-radius:999px;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.disciplines li:first-child{background:var(--ink);color:var(--paper)}
+.disciplines a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border:2px solid var(--ink);border-radius:999px;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.disciplines a span{transition:transform .2s}
+.disciplines a:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.disciplines a:hover span{transform:translateY(3px)}
+.disciplines li:first-child a{background:var(--ink);color:var(--paper)}
+.disciplines li:first-child a:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+[id]{scroll-margin-top:96px}
+.svc article:target{box-shadow:0 0 0 4px var(--soft),0 0 0 8px var(--ink)}
 .sticker{position:absolute;right:32px;bottom:48px;width:150px;height:150px}
 .sticker svg{width:100%;height:100%;animation:spin 18s linear infinite}
 .sticker .core{position:absolute;inset:38px;border-radius:50%;background:var(--orange);display:grid;place-items:center;font-size:30px;font-weight:800}
@@ -76,7 +82,7 @@ section{padding:112px 0}
 
 .numbers{background:var(--ink);color:var(--paper);padding:72px 0}
 .numbers .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:24px}
-.numbers b{display:block;font-size:clamp(36px,4.4vw,64px);font-stretch:85%;color:var(--orange);margin-bottom:8px}
+.numbers b{display:block;font-size:clamp(36px,4.4vw,64px);font-stretch:85%;word-spacing:.1em;color:var(--orange);margin-bottom:8px}
 .numbers span{font-size:16px;color:#E6DBD3}
 
 /* Work list */
@@ -148,6 +154,7 @@ body.talk .panel{transform:none;visibility:visible}
 @media (max-width:980px){
   .sides,.svc{grid-template-columns:1fr}
   .numbers .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
+  .numbers .wrap > div:first-child{grid-column:1 / -1}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
   .work li{grid-template-columns:1fr;gap:6px;padding:26px 8px}
   .work .tag{justify-self:start;text-align:left}
@@ -201,9 +208,9 @@ body.talk .panel{transform:none;visibility:visible}
     <p class="label">Ksenia Petukhova — Tallinn, Estonia</p>
     <h1 class="display">Social that sells<span class="o">.</span></h1>
     <ul class="disciplines" aria-label="What I do">
-      <li>SMM</li>
-      <li>Social Media Design</li>
-      <li>Email Marketing</li>
+      <li><a href="#smm">SMM <span aria-hidden="true">↓</span></a></li>
+      <li><a href="#design">Social Media Design <span aria-hidden="true">↓</span></a></li>
+      <li><a href="#email">Email Marketing <span aria-hidden="true">↓</span></a></li>
     </ul>
     <div class="sticker" aria-hidden="true">
       <svg viewBox="0 0 150 150">
@@ -239,7 +246,7 @@ body.talk .panel{transform:none;visibility:visible}
           <span class="num">02</span>
           <h3 class="display">Brand</h3>
           <p class="meta">MERFYS · 2021–now</p>
-          <p>Head of Marketing at a premium bedding brand: content, social, launches and collaborations. Grew Instagram from 20k to 120k followers and sales 5×.</p>
+          <p>Head of Marketing at a premium bedding brand: content, social, launches and collaborations. I help the brand grow its community and its sales.</p>
         </article>
         <article class="side">
           <span class="num">03</span>
@@ -253,7 +260,7 @@ body.talk .panel{transform:none;visibility:visible}
 
   <div class="numbers">
     <div class="wrap">
-      <div><b class="display">20k → 120k</b><span>Instagram followers grown</span></div>
+      <div><b class="display">I help brands grow.</b><span>On social, in the inbox and in sales</span></div>
       <div><b class="display">5×</b><span>Sales growth</span></div>
       <div><b class="display">20</b><span>Product &amp; seasonal launches</span></div>
       <div><b class="display">7+</b><span>Years in content &amp; marketing</span></div>
@@ -269,7 +276,7 @@ body.talk .panel{transform:none;visibility:visible}
       <ul class="work">
         <li>
           <h3 class="display">MERFYS Instagram</h3>
-          <p>From 20k to 120k followers with a new content strategy, brand storytelling and influencers.</p>
+          <p>Grew the brand's community with a new content strategy, brand storytelling and influencers.</p>
           <span class="tag">SMM · Content</span>
         </li>
         <li>
@@ -308,7 +315,7 @@ body.talk .panel{transform:none;visibility:visible}
         <span class="label">Services</span>
       </div>
       <div class="svc">
-        <article>
+        <article id="smm">
           <h3 class="display">SMM</h3>
           <ul>
             <li>Social media strategy</li>
@@ -317,7 +324,7 @@ body.talk .panel{transform:none;visibility:visible}
             <li>Community &amp; reporting</li>
           </ul>
         </article>
-        <article>
+        <article id="design">
           <h3 class="display">Social media design</h3>
           <ul>
             <li>Posts &amp; carousels</li>
@@ -326,7 +333,7 @@ body.talk .panel{transform:none;visibility:visible}
             <li>Feed look &amp; templates in Figma</li>
           </ul>
         </article>
-        <article>
+        <article id="email">
           <h3 class="display">Email marketing</h3>
           <ul>
             <li>Newsletters</li>
